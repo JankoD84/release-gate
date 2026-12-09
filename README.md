@@ -1,5 +1,7 @@
 # Release Gate
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor%20on%20GitHub-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JankoD84)
+
 Agent-native software release decisions with human control.
 
 Release Gate exposes software-release evidence and controlled release decisions to browser agents through WebMCP. In LIVE mode, its primary question is now: “Can this change safely merge?” The system computes deterministic recommendations from CI, tests, dependency security, and change-risk evidence while preserving explicit human authority over final decisions.
@@ -220,6 +222,25 @@ Hackathon / reference implementation. LIVE mode intentionally supports only publ
 - [OpenAI WebMCP Challenge notes](HACKATHON.md)
 - [Agent evaluation scenarios](AGENT_EVALS.md)
 - [Demo script](DEMO.md)
+
+## Support this project
+
+If this project saves you time or helps improve your engineering workflows, consider supporting its continued development.
+
+Your sponsorship helps fund:
+
+- Open-source project maintenance and improvements.
+- Documentation, testing, and reliability.
+- Development infrastructure and equipment.
+- New features and independent technical research.
+
+Both monthly and one-time sponsorships are available.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/JankoD84) · [Learn more about my sponsorship campaign](https://janduris.vercel.app/sponsors)
+
+Financial sponsorship is entirely optional. Bug reports, feedback, contributions, and sharing the project are also valuable ways to support this work.
+
+Thank you for supporting independent open-source development.
 
 ## License
 
