@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { WebMcpProvider } from "@/components/webmcp/webmcp-provider";
 import "./globals.css";
 
@@ -12,6 +13,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full">
         <WebMcpProvider>{children}</WebMcpProvider>
+        <Analytics />
       </body>
     </html>
   );
